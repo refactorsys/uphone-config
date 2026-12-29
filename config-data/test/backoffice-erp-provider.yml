@@ -31,6 +31,7 @@ api:
   erp-sofya:
     base-url: ${ERP_SOFYA_URL}
     base-url-tv: ${ERP_SOFYA_URL_TV}
+    base-url-2: ${ERP_SOFYA_URL_2}
     phone-path: ${ERP_SOFYA_PHONE_PATH}
     token-path: ${ERP_SOFYA_TOKEN_PATH}
     biometric-path: ${ERP_SOFYA_BIOMETRIC_PATH}
