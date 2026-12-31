@@ -29,8 +29,8 @@ camunda:
     admin-user:
       id: ${CAMUNDA_ADMIN_ID}
       password: ${CAMUNDA_ADMIN_PASS}
-      authorization:
-        enabled: true
+    authorization:
+      enabled: true
     database:
       schema-update: false
       type: mysql
